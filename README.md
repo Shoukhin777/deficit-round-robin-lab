@@ -2,6 +2,37 @@
 
 Created and owned by Shoukhin.
 
+<!-- unlimitedbd-discovery-v1 -->
+## What this project does
+
+Simulate weighted fair queue scheduling with deficit round robin and variable packet sizes.
+
+## AI and automation integration
+
+| Field | Details |
+| --- | --- |
+| Interface | cli |
+| Runtime | Python 3.10+ |
+| Input | Finite ordered packet queues, flow weights and base quantum |
+| Output | Deterministic packet scheduling replay |
+| Limits | No live packet I/O, arrivals, wall-clock timing or guaranteed bandwidth. |
+| Tests | `python -m unittest -v` |
+
+Example (see the existing Usage section for input details):
+
+```sh
+python tool.py queues.json
+```
+
+Machine-readable discovery: [project-metadata.json](project-metadata.json) and [llms.txt](llms.txt). These files describe the implementation and limitations for indexing, retrieval and automation integration; they do not grant execution permission or guarantee search ranking.
+
+## Search topics
+
+#Fairness #Networking #Python #Queueing #Scheduling #UnlimitedbdLabs #OpenSource #Automation #OfflineTools
+
+<!-- /unlimitedbd-discovery-v1 -->
+
+
 Replay deficit round robin with weighted quanta and packet-sized work items in a bounded offline scheduler.
 
 ## Usage (Python 3.10+)
